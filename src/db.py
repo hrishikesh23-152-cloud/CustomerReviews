@@ -18,7 +18,7 @@ def initialize_db():
         conn.execute("""
             CREATE TABLE IF NOT EXISTS reviews (
                 id  INTEGER PRIMARY KEY AUTOINCREMENT,
-                customer_name TEXT,
+                customer_name TEXT NOT NULL UNIQUE,
                 review TEXT NOT NULL UNIQUE,
                 label TEXT NOT NULL,
                 score INTEGER,
